@@ -1,0 +1,23 @@
+.categories-wrap {
+  display:flex;
+  gap:10px;
+  margin-top:12px;
+  flex-wrap:wrap;
+}
+.cat-btn{
+  background:transparent;
+  border:1px solid rgba(15,23,42,0.08);
+  padding:8px 12px;
+  border-radius:999px;
+  cursor:pointer;
+  font-weight:600;
+  color:var(--text);
+  transition:all .15s;
+}
+.cat-btn:hover{ transform:translateY(-2px); }
+.cat-btn.active{
+  background:linear-gradient(90deg,#ff7a76,#ffb3af);
+  color:white;
+  border:none;
+  box-shadow:0 6px 18px rgba(255,99,102,0.12);
+}

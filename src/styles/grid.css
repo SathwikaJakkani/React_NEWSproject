@@ -1,0 +1,11 @@
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* same width for all cards */
+  gap: 20px; /* consistent spacing between cards */
+  margin-top: 20px;
+  align-items: stretch; /* ensures all cards are same height in a row */
+}
+
+@media (max-width:480px){
+  .news-grid { gap:12px; }
+}
