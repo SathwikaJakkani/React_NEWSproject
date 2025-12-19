@@ -1,5 +1,4 @@
-// NOTE: For production, DO NOT keep your API key in front-end code.
-// Move this request to a server endpoint or use environment variables and a proxy.
+
 const API_KEY = "2220042c196e49708bea4d099c76353b";
 const BASE = "https://newsapi.org/v2";
 
@@ -25,6 +24,5 @@ export async function getEverythingByQuery(query = "latest", pageSize = 20, sort
 }
 
 export async function getTrendingNews(pageSize = 20) {
-  // 'trending' as a query; you can change to 'top' or any other query term
   return getEverythingByQuery("trending", pageSize, "popularity");
 }
